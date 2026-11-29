@@ -1,0 +1,8 @@
+example,rq,unit,n_candidates,n_hits,n_files,hits_per_type
+Ex1 justification nearby,RQ1,conflict span,471,27,18,"{'Direct_NegEval': 19, 'Indirect_NegEval': 4, 'Correction': 3, 'Challenge': 1}"
+"Ex2 Evidence, Direct_NegEval para",RQ1,paragraph,200,55,32,"{'Direct_NegEval': 31, 'Challenge/Correction/Direct_NegEval': 9, 'Direct_NegEval/Indirect_NegEval': 9, 'Correction/Direct_NegEval': 2, 'Challenge/Direct_NegEval/Indirect_NegEval': 2, 'Challenge/Correction/Direct_NegEval/Indirect_NegEval': 2}"
+Ex3 Purpose in conflict,RQ2,conflict span,471,44,23,"{'Direct_NegEval': 22, 'Indirect_NegEval': 14, 'Correction': 6, 'Challenge': 2}"
+"Ex4 Cause/Result, Direct_NegEval para",RQ2,paragraph,200,46,30,"{'Direct_NegEval': 34, 'Challenge/Correction/Direct_NegEval': 6, 'Direct_NegEval/Indirect_NegEval': 3, 'Correction/Direct_NegEval': 1, 'Challenge/Direct_NegEval/Indirect_NegEval': 1, 'Challenge/Correction/Direct_NegEval/Indirect_NegEval': 1}"
+Ex5 Direct_NegEval + Concession/Contrast/Antithesis,RQ3,conflict span,249,29,17,{'Direct_NegEval': 29}
+Ex6 Attribution in Challenge,-,conflict span,40,14,9,{'Challenge': 14}
+Ex7 List in Direct/Indirect para,-,paragraph,271,99,41,"{'Direct_NegEval': 42, 'Indirect_NegEval': 25, 'Direct_NegEval/Indirect_NegEval': 17, 'Challenge/Correction/Direct_NegEval': 8, 'Challenge/Direct_NegEval/Indirect_NegEval': 3, 'Challenge/Correction/Direct_NegEval/Indirect_NegEval': 3, 'Correction/Direct_NegEval': 1}"
